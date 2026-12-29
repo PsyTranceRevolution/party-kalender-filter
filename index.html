@@ -106,6 +106,28 @@
   .details .ext { display: inline-block; margin-top: 4px; }
   .empty { background: #1f1f1f; border: 1px solid #333; border-radius: 10px; padding: 18px; text-align: center; color: #bdbdbd; }
   .loading { color: #bdbdbd; padding: 20px; text-align: center; }
+  .signup {
+    margin-top: 24px;
+    background: #1f1f1f;
+    border: 1px solid #ff2e88;
+    border-radius: 10px;
+    padding: 16px;
+    text-align: center;
+  }
+  .signup h2 { font-size: 18px; margin: 0 0 6px; color: #fff; }
+  .signup p { color: #bdbdbd; font-size: 14px; margin: 0 0 12px; }
+  .signup-btn {
+    display: inline-block;
+    background: #ff2e88;
+    color: #fff;
+    font-weight: 700;
+    font-size: 15px;
+    text-decoration: none;
+    border-radius: 999px;
+    padding: 10px 22px;
+  }
+  .signup-btn:hover { background: #ff5da2; }
+  .signup small { display: block; margin-top: 10px; font-size: 12px; color: #8a8a8a; }
   .foot { margin-top: 24px; font-size: 12px; color: #8a8a8a; text-align: center; }
   @media (max-width: 560px) {
     .thumb { flex-basis: 72px; width: 72px; height: 72px; }
@@ -142,6 +164,12 @@
 
   <div class="counter" id="counter"></div>
   <div id="list"><div class="loading">Events werden geladen …</div></div>
+  <div class="signup" id="signup">
+    <h2>Keine Party mehr verpassen</h2>
+    <p>Melde dich an und erfahre per E-Mail, wenn neue Partys und Festivals dazukommen – ein Update pro Woche, nur für die Genres, die du wählst.</p>
+    <a class="signup-btn" href="https://docs.google.com/forms/d/e/1FAIpQLSei9yQtBoWEY4P_u_K0lUbTZ12sdf_xXkfmjn0CN3SBETG4xg/viewform" target="_blank" rel="noopener">Per E-Mail anmelden</a>
+    <small>Deine E-Mail-Adresse wird nur für die Kalender-Updates verwendet.</small>
+  </div>
   <div class="foot" id="foot"></div>
 </div>
 
