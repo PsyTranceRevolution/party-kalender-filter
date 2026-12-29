@@ -13,6 +13,14 @@ blockierten Velo-Nachbau (Wix Harmony kann keinen Code).
   Regionsfilter (Alle Orte / Schweiz / International), Monatsgruppen,
   Details aufklappbar mit Stil + Link zur Event-Seite, Cover-Bilder
   (Hotlinks) oder Genre-farbige Platzhalter.
+  **Location-Suche (seit 29.12.2026):** Eingabefeld „Location suchen"
+  mit Autocomplete aus den Daten – Venues (z. B. Kulturzentrum
+  Galvanik, Stadtchäller Winterthur) und Städte (z. B. Zürich, Aarau),
+  jeweils mit Event-Anzahl. Auswahl filtert auf Events genau dieser
+  Venue/Stadt (nächste zuerst), kombinierbar mit Genre-Schaltern,
+  Regionsfilter und Textsuche. Aktiver Filter steht im Zähler
+  („X von 220 Events · in/an [Location]") und lässt sich per
+  „✕ Location-Filter löschen" (oder Text leeren) zurücksetzen.
 - `events.json` – 220 Events (30.12.2026–25.09.2027, Stand 29.12.2026,
   187 mit Bild). Wird täglich vom Workflow neu erzeugt.
 - `update-events.py` – holt den öffentlichen ICS-Feed serverseitig,
