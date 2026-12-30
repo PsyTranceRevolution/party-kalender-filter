@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-29",
+ "generated": "2026-12-30",
  "source": "Party Kalender Schweiz (Google Calendar ICS)",
- "cutoff": "2026-12-29",
- "count": 220,
+ "cutoff": "2026-12-30",
+ "count": 224,
  "events": [
   {
    "key": "20261230-unity-of-rave-hardline-vol-3-zug",
@@ -613,23 +613,24 @@
   },
   {
    "key": "20270102-neujahrstanz-8-luzern",
-   "uid": "1ajos9j7p45q49p08kdvv5tunc@google.com",
+   "uid": "ggrna3dkm97sq427nac9jgt1uc@google.com",
    "title": "Neujahrstanz 8 (Luzern)",
    "datetime": "2027-01-02T16:00:00+01:00",
    "date": "2027-01-02",
    "time": "16:00",
    "allDay": false,
-   "venue": "Hubbly Bar & Lounge",
+   "venue": "Luzern",
    "city": "Luzern",
    "country": "Schweiz",
    "region": "Schweiz",
    "genres": [
     "Psytrance",
-    "Progressive"
+    "Progressive",
+    "Trance"
    ],
-   "style": "Psytrance / Progressive / Goa (Goabase Schweiz, UPDATE)",
-   "sourceUrl": "https://www.goabase.net/de/party/neujahrstanz-8/118698",
-   "locationRaw": "Hubbly Bar & Lounge, Gibraltarstrasse 34, 6003 Luzern, Schweiz",
+   "style": "Psytrance / Progressive / Trance",
+   "sourceUrl": "https://www.goabase.net/de/party/?country=Switzerland",
+   "locationRaw": "Luzern, Schweiz",
    "imageUrl": "https://img.goabase.net/images/goabase-og-image-279.jpg"
   },
   {
@@ -734,6 +735,26 @@
    "sourceUrl": "https://www.goabase.net/de/party/trance-romance/118396",
    "locationRaw": "UnvermeidBar, Rathausgasse 22, 5400 Baden, Schweiz",
    "imageUrl": "https://img.goabase.net/images/flyer/full/20261113_trance-romance_20260924232044.png"
+  },
+  {
+   "key": "20270108-coarse-hardtechno-industrial-zurich",
+   "uid": "cmqsselimjdjfvtdethj7dm944@google.com",
+   "title": "COARSE - HARDTECHNO / INDUSTRIAL (Zürich)",
+   "datetime": "2027-01-08T23:00:00+01:00",
+   "date": "2027-01-08",
+   "time": "23:00",
+   "allDay": false,
+   "venue": "CLUB04",
+   "city": "Zürich",
+   "country": "Schweiz",
+   "region": "Schweiz",
+   "genres": [
+    "Techno"
+   ],
+   "style": "Hardtechno / Industrial (Techno)",
+   "sourceUrl": "https://eventfrog.ch/de/events/ch/house-techno-partys.html",
+   "locationRaw": "CLUB04, Zürich, Schweiz",
+   "imageUrl": "https://eventfrog.ch/img/ogimage-fallback.png"
   },
   {
    "key": "20270108-coarse-hard-techno-industrial-zurich",
@@ -899,6 +920,26 @@
    "sourceUrl": "https://eventfrog.ch/de/p/partys/house-techno/libidoh-nasty-2027-zuerich-7528883957066148329.html",
    "locationRaw": "Fabrik Du Plaisir, Schiffbaustrasse 3, 8005 Zürich, Schweiz",
    "imageUrl": "https://res.eventfrog.net/eventfrog-bild-bild-fuer-ticketshop--CUVIHWI6.webp?_=1796136654000"
+  },
+  {
+   "key": "20270109-opening-2027-w-vendex-luciid-rikhter-zurich",
+   "uid": "f8chvo4l8a79703mlj5fs0hdas@google.com",
+   "title": "Opening 2027 w/ Vendex, Luciid, Rikhter (Zürich)",
+   "datetime": "2027-01-09T23:00:00+01:00",
+   "date": "2027-01-09",
+   "time": "23:00",
+   "allDay": false,
+   "venue": "MÄX",
+   "city": "Zürich",
+   "country": "Schweiz",
+   "region": "Schweiz",
+   "genres": [
+    "Techno"
+   ],
+   "style": "Techno / Hardtechno w/ Vendex, Luciid, Rikhter",
+   "sourceUrl": "https://eventfrog.ch/de/events/ch/house-techno-partys.html",
+   "locationRaw": "MÄX, Zürich, Schweiz",
+   "imageUrl": "https://eventfrog.ch/img/ogimage-fallback.png"
   },
   {
    "key": "20270114-tutti-frooti-festival-thailand",
@@ -1152,23 +1193,24 @@
   },
   {
    "key": "20270116-groovadelic-2-floors-sion",
-   "uid": "cbaclbfi3t93q8tj0kltghlii4@google.com",
+   "uid": "sv12um4ntsud1klea7upvgk0lo@google.com",
    "title": "GROOVADELIC 2 FLOORS (Sion)",
    "datetime": "2027-01-16T22:00:00+01:00",
    "date": "2027-01-16",
    "time": "22:00",
    "allDay": false,
-   "venue": "Sion",
+   "venue": "HEAT Club",
    "city": "Sion",
    "country": "Schweiz",
    "region": "Schweiz",
    "genres": [
     "Psytrance",
-    "Progressive"
+    "Progressive",
+    "Darkpsy/Forest"
    ],
-   "style": "Psytrance / Progressive (2 Floors)",
-   "sourceUrl": "https://www.goabase.net/party/groovadelic-2-floors/117771",
-   "locationRaw": "Sion, Schweiz",
+   "style": "Psy Tech / Zenon Prog / Psytrance / Forest (2 Floors)",
+   "sourceUrl": "https://www.goabase.net/fr/party/groovadelic-2-floors/117771",
+   "locationRaw": "HEAT Club, Ronquoz 122, 1950 Sion, Schweiz",
    "imageUrl": "https://img.goabase.net/images/goabase-og-image-279.jpg"
   },
   {
@@ -1194,7 +1236,7 @@
   },
   {
    "key": "20270116-mokkadelic-thun",
-   "uid": "mhjcdqc27jhkgv3d60cm6nd044@google.com",
+   "uid": "a9kp0k15klr8d0o6pkmqs7auuo@google.com",
    "title": "MOKKADELIC (Thun)",
    "datetime": "2027-01-16T22:30:00+01:00",
    "date": "2027-01-16",
@@ -1205,13 +1247,11 @@
    "country": "Schweiz",
    "region": "Schweiz",
    "genres": [
-    "Psytrance",
-    "Progressive",
-    "Techno"
+    "Psytrance"
    ],
-   "style": "Progressive / Psytrance / Psytechno (Eventfrog Schweiz)",
-   "sourceUrl": "https://eventfrog.ch/en/p/parties/goa/mokkadelic-thun-7508988548734810859.html",
-   "locationRaw": "CAFE BAR MOKKA, Thun, Schweiz",
+   "style": "Psytrance / Goa (Eventfrog Schweiz, NEU)",
+   "sourceUrl": "https://eventfrog.ch/",
+   "locationRaw": "CAFE BAR MOKKA, Allmendstrasse 14, 3600 Thun, Schweiz",
    "imageUrl": "https://res.eventfrog.net/production_res_public/party-visual-YD96PSQF-XAK2PZJE.jpg?_=1783280704000"
   },
   {
@@ -1383,6 +1423,27 @@
    "sourceUrl": "https://eventfrog.ch/de/p/gruppen/10-years-of-the-trip-7530302447442479517.html",
    "locationRaw": "Kulti Wetzikon, Zürcherstrasse 42, 8620 Wetzikon, Schweiz",
    "imageUrl": "https://res.eventfrog.net/the-trip-10-jahrefgb-banner-6345KHWR.webp?_=1795364220000"
+  },
+  {
+   "key": "20270123-all-eyes-on-us-techno-edition-aarau",
+   "uid": "kt7jb7fatmqij19jth8qjlf6qc@google.com",
+   "title": "ALL EYES ON US - Techno Edition (Aarau)",
+   "datetime": "2027-01-23T22:00:00+01:00",
+   "date": "2027-01-23",
+   "time": "22:00",
+   "allDay": false,
+   "venue": "Aarau",
+   "city": "Aarau",
+   "country": "Schweiz",
+   "region": "Schweiz",
+   "genres": [
+    "Techno",
+    "Hardstyle"
+   ],
+   "style": "Techno / Hardtechno / Hardstyle w/ Krabat & RĖA",
+   "sourceUrl": "https://eventfrog.ch/de/p/partys/rave/all-eyes-on-us-techno-edition-aarau-7533192044753220068.html",
+   "locationRaw": "Aarau, Schweiz",
+   "imageUrl": "https://res.eventfrog.net/web-banner-1568x958px-1ZSKSKCR.webp?_=1797943109000"
   },
   {
    "key": "20270123-friends-of-trance-part-20-basel",
@@ -1698,6 +1759,27 @@
    "imageUrl": "https://img.goabase.net/images/page/goabase-party--103-800x420.jpg"
   },
   {
+   "key": "20270201-culture-fusion-festival-2027-nepal",
+   "uid": "80uclsljsl2lk23l3sknh9ufgs@google.com",
+   "title": "Culture Fusion Festival 2027 (Nepal)",
+   "datetime": "2027-02-01T14:00:00+01:00",
+   "date": "2027-02-01",
+   "time": "14:00",
+   "allDay": false,
+   "venue": "Myāgdī",
+   "city": "Myāgdī",
+   "country": "Nepal",
+   "region": "International",
+   "genres": [
+    "Psytrance",
+    "Hi-Tech"
+   ],
+   "style": "Psytrance / Hi-Tech / Festival (International, 10 Tage)",
+   "sourceUrl": "https://www.goabase.net/party/?tag=Hi-Tech",
+   "locationRaw": "Myāgdī, Nepal",
+   "imageUrl": null
+  },
+  {
    "key": "20270205-dimension-festival-2027-origins-edition-neuseeland",
    "uid": "kd273r1sf33m4gt84o1re156es@google.com",
    "title": "Dimension Festival 2027 | Origins Edition (Neuseeland)",
@@ -1868,13 +1950,13 @@
   },
   {
    "key": "20270206-beyond-reality-2027-luzern",
-   "uid": "5q3u3jr9v84irn2jqlv4tod8bg@google.com",
-   "title": "BEYOND REALITY – 2027 (Luzern)",
+   "uid": "ij5vjljveomd8f9mmc2rdumg78@google.com",
+   "title": "BEYOND REALITY 2027 (Luzern)",
    "datetime": "2027-02-06T22:00:00+01:00",
    "date": "2027-02-06",
    "time": "22:00",
    "allDay": false,
-   "venue": "Musikzentrum Sedel",
+   "venue": "Luzern",
    "city": "Luzern",
    "country": "Schweiz",
    "region": "Schweiz",
@@ -1882,9 +1964,9 @@
     "Psytrance",
     "Progressive"
    ],
-   "style": "Psytrance / Progressive",
-   "sourceUrl": "https://www.goabase.net/en/party/beyond-reality-2027-w-morten-granau-cloud7-lovegun-uvm/118596",
-   "locationRaw": "Musikzentrum Sedel, Luzern, Schweiz",
+   "style": "Progressive Psytrance / Psytrance w/ Morten Granau, Cloud7, Lovegun uvm.",
+   "sourceUrl": "https://www.goabase.net/party/?searchdate=2027-02-06",
+   "locationRaw": "Luzern, Schweiz",
    "imageUrl": "https://img.goabase.net/images/flyer/full/20270206_beyond-reality-2027-w-morten-granau-cloud7-lovegun-uvm_20261028235024.jpg"
   },
   {
@@ -2078,7 +2160,7 @@
   },
   {
    "key": "20270213-shock-wave-baden",
-   "uid": "0p3a4q7mltsv7832p0mgkiknvk@google.com",
+   "uid": "sfa2seljp9t04rb1ju2jq1i7l8@google.com",
    "title": "Shock Wave (Baden)",
    "datetime": "2027-02-13T23:00:00+01:00",
    "date": "2027-02-13",
@@ -2091,9 +2173,9 @@
    "genres": [
     "Hardstyle"
    ],
-   "style": "Rawstyle / Hardstyle (Eventfrog Schweiz, UPDATE)",
-   "sourceUrl": "https://eventfrog.ch/de/p/partys/hardstyle/shock-wave-baden-7533511512620593768.html",
-   "locationRaw": "Nordportal, Schmiedestrasse 12, 5400 Baden, Schweiz",
+   "style": "Hardstyle",
+   "sourceUrl": "https://eventfrog.ch/de/events/ch/hardstyle-partys.html",
+   "locationRaw": "Nordportal, Baden, Schweiz",
    "imageUrl": "https://res.eventfrog.net/img-9844-QTJ0JWJX.webp?_=1796321321000"
   },
   {
@@ -2139,11 +2221,11 @@
   },
   {
    "key": "20270226-hard-style-night-sirnach",
-   "uid": "2gm9a2idgsm9tnd4pdi5357gsc@google.com",
+   "uid": "lm6400hckj6at2os9ihqiooj6o@google.com",
    "title": "HARD STYLE NIGHT (Sirnach)",
-   "datetime": "2027-02-26T21:01:00+01:00",
+   "datetime": "2027-02-26T21:00:00+01:00",
    "date": "2027-02-26",
-   "time": "21:01",
+   "time": "21:00",
    "allDay": false,
    "venue": "SiFA Festzelt Etziwiese",
    "city": "Sirnach",
@@ -2153,8 +2235,8 @@
     "Hardstyle"
    ],
    "style": "Hardstyle",
-   "sourceUrl": "https://eventfrog.ch/de/p/partys/hardstyle/hard-style-night-sirnach-7515843401104809445.html",
-   "locationRaw": "SiFA Festzelt Etziwiese, Frauenfelderstrasse 6, 8370 Sirnach, Schweiz",
+   "sourceUrl": "https://eventfrog.ch/de/events/ch/hardstyle-partys.html",
+   "locationRaw": "SiFA Festzelt Etziwiese, Sirnach, Schweiz",
    "imageUrl": "https://res.eventfrog.net/hardstylenight-eventfrog-75J3BDAQ.webp?_=1791916705000"
   },
   {
@@ -2388,7 +2470,7 @@
   },
   {
    "key": "20270306-hard-x-w-ben-techy-st-gallen",
-   "uid": "0j2gmivov81k8tfosuqmitloec@google.com",
+   "uid": "7telgqr9u52qvb3mk4uitcc8o8@google.com",
    "title": "HARD.X w/ Ben Techy (St. Gallen)",
    "datetime": "2027-03-06T23:00:00+01:00",
    "date": "2027-03-06",
@@ -2399,12 +2481,11 @@
    "country": "Schweiz",
    "region": "Schweiz",
    "genres": [
-    "Techno",
-    "House/Electronic"
+    "Techno"
    ],
-   "style": "Hard Techno / Electronic (Eventfrog Schweiz, NEU)",
-   "sourceUrl": "https://eventfrog.ch/de/p/partys/electronic-edm/hard-x-w-ben-techy-kugl-st-gallen-sankt-gallen-7529281729988706302.html",
-   "locationRaw": "Kugl - Kultur am Gleis, Güterbahnhofstrasse 4, 9000 St. Gallen, Schweiz",
+   "style": "Techno / Hard Techno",
+   "sourceUrl": "https://eventfrog.ch/de/events/ch/electronic-edm-partys.html",
+   "locationRaw": "Kugl - Kultur am Gleis, St. Gallen, Schweiz",
    "imageUrl": "https://res.eventfrog.net/27-03-06-banner-ben-techy-SQDB66GT.webp?_=1795120680000"
   },
   {
@@ -2557,7 +2638,7 @@
   },
   {
    "key": "20270326-the-groovroom-sion",
-   "uid": "ei0g2v8ikg3boobacb3bjmi2no@google.com",
+   "uid": "5mjq35tnt5km9i583bhaqfqh5o@google.com",
    "title": "The GroovRoom (Sion)",
    "datetime": "2027-03-26T23:00:00+01:00",
    "date": "2027-03-26",
@@ -2570,12 +2651,11 @@
    "genres": [
     "Psytrance",
     "Progressive",
-    "Techno",
     "Darkpsy/Forest"
    ],
-   "style": "Psytech / Minimal Dark Prog / Tribal Techno Prog / Psytrance & Forest (Goabase Schweiz)",
+   "style": "Psy Tech / Minimal / Dark Prog / Bush Prog / Forest",
    "sourceUrl": "https://www.goabase.net/party/the-groovroom/118794",
-   "locationRaw": "HEAT Club, Rue des Ronquoz 122, 1950 Sion, Schweiz",
+   "locationRaw": "HEAT Club, Ronquoz 122, 1950 Sion, Schweiz",
    "imageUrl": "https://img.goabase.net/images/goabase-og-image-279.jpg"
   },
   {
@@ -2621,8 +2701,8 @@
   },
   {
    "key": "20270327-celestial-solaris-easter-gathering-2027-zug",
-   "uid": "v2ephr926h3ecpmqhfhblln730@google.com",
-   "title": "Celestial Solaris (Easter Gathering 2027) (Zug)",
+   "uid": "6hdrhh48bm9vtkfot2vq7bitqk@google.com",
+   "title": "Celestial Solaris – Easter Gathering 2027 (Zug)",
    "datetime": "2027-03-27T22:00:00+01:00",
    "date": "2027-03-27",
    "time": "22:00",
@@ -2636,8 +2716,8 @@
     "Hi-Tech",
     "Psycore"
    ],
-   "style": "Psycore / Hi-Tech / Darkpsy (Goabase Schweiz, NEU)",
-   "sourceUrl": "https://www.goabase.net/party/?saAtt[tag]=psycore&saPartyAtt[id]=73222",
+   "style": "Hi-Tech / Psycore / Darkpsy (Easter Gathering 2027, Goabase Schweiz)",
+   "sourceUrl": "https://www.goabase.net/party/?tag=Hi-Tech",
    "locationRaw": "Zug, Schweiz",
    "imageUrl": "https://img.goabase.net/images/flyer/full/20270327_celestial-solaris-easter-gathering-2027_20261104135818.png"
   },
@@ -3522,7 +3602,7 @@
    "style": "Hi-Tech / Dark Psytrance / Psytrance (Festival-Guide / Veranstalter-Instagram Deutschland, NEU)",
    "sourceUrl": "https://psymedia.co.za/festival/forrest-explosion-festival/",
    "locationRaw": "19089 Zapel (bei Crivitz), Deutschland",
-   "imageUrl": null
+   "imageUrl": "https://psymedia.co.za/wp-content/uploads/ForRest-Explosion-Festival-2025-scaled.jpg"
   },
   {
    "key": "20270622-punarvasu-gathering-2027-schweden",
@@ -3778,24 +3858,24 @@
   },
   {
    "key": "20270705-masters-of-puppets-festival-2027-tschechien",
-   "uid": "77p48gd953kaq25imv6t124gq0@google.com",
+   "uid": "5l0ilj8bbinci4rl3016ufdvog@google.com",
    "title": "Masters of Puppets Festival 2027 (Tschechien)",
    "datetime": "2027-07-05T13:00:00+02:00",
    "date": "2027-07-05",
    "time": "13:00",
    "allDay": false,
-   "venue": "Valeč v Čechách",
-   "city": "364 53 Valeč",
+   "venue": "Valeč",
+   "city": "Valeč",
    "country": "Tschechien",
    "region": "International",
    "genres": [
+    "Psytrance",
     "Darkpsy/Forest",
-    "Hi-Tech",
-    "Psycore"
+    "Hi-Tech"
    ],
-   "style": "Darkpsy, Hi-Tech, Psycore, Forest, Tekno (Europa / Tschechien)",
-   "sourceUrl": "https://www.goabase.net/de/festival/masters-of-puppets-festival-2027/118763",
-   "locationRaw": "Valeč v Čechách, Široká 39, 364 53 Valeč, Tschechien",
+   "style": "Hi-Tech / Psytrance / Darkpsy (Festival, 6 Tage)",
+   "sourceUrl": "https://www.goabase.net/party/?tag=Hi-Tech",
+   "locationRaw": "Valeč, Tschechien",
    "imageUrl": "https://img.goabase.net/images/page/goabase-party--104-800x420.jpg"
   },
   {
