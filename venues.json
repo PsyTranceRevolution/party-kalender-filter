@@ -1,0 +1,1006 @@
+{
+ "generated": "2027-01-02",
+ "source": "Nominatim (OpenStreetMap)",
+ "count": 167,
+ "venues": {
+  "|Zürich|Schweiz": {
+   "lat": 47.3744489,
+   "lon": 8.5410422,
+   "display": "Zürich, Bezirk Zürich, Zürich, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "city"
+  },
+  "19089 Zapel (bei Crivitz)|Zapel (bei Crivitz)|Deutschland": {
+   "lat": 53.5539125,
+   "lon": 11.6650931,
+   "display": "Zapel, Crivitz, Ludwigslust-Parchim, Mecklenburg-Vorpommern, Deutschland",
+   "level": "city"
+  },
+  "Aldeia Outro Mundo|Lagoinha|Brasilien": {
+   "lat": -23.0898337,
+   "lon": -45.1903825,
+   "display": "Lagoinha, São Paulo, Região Sudeste, Brasil",
+   "level": "city"
+  },
+  "Almonte|Huelva|Spanien": {
+   "lat": 37.2611686,
+   "lon": -6.5175751,
+   "display": "Almonte, El Condado, Huelva, Andalucía, España",
+   "level": "venue"
+  },
+  "Alp Grosser Schwyberg|Plasselb|Schweiz": {
+   "lat": 46.7037682,
+   "lon": 7.2703959,
+   "display": "Alp Grosser Schwyberg, Gross Schwyberg, Plasselb, Sensebezirk, Fribourg/Freiburg, 1716, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "venue"
+  },
+  "Alte Kaserne|Zürich|Schweiz": {
+   "lat": 47.3768417,
+   "lon": 8.5290425,
+   "display": "Alte Kaserne, 16, Kanonengasse, Langstrasse, Kreis 4, Zürich, Bezirk Zürich, Zürich, 8004, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "venue"
+  },
+  "Altendorf|Altendorf|Schweiz": {
+   "lat": 47.1916374,
+   "lon": 8.8294983,
+   "display": "Altendorf, March, Schwyz, 8852, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "city"
+  },
+  "Arosa|Arosa|Schweiz": {
+   "lat": 46.7797248,
+   "lon": 9.6781356,
+   "display": "Arosa, Plessur, Graubünden/Grischun/Grigioni, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "city"
+  },
+  "BASE Events Venue|Paphos|Zypern": {
+   "lat": 34.7743988,
+   "lon": 32.4231586,
+   "display": "Δήμος Πάφου, Επαρχία Πάφου, Κύπρος, Κύπρος - Kıbrıs",
+   "level": "city"
+  },
+  "BERNEXPO|Bern|Schweiz": {
+   "lat": 46.9589636,
+   "lon": 7.467338,
+   "display": "BernExpo, Beundenfeld, Stadtteil IV, Bern, Verwaltungskreis Bern-Mittelland, Verwaltungsregion Bern-Mittelland, Bern/Berne, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "venue"
+  },
+  "Baden|Baden|Schweiz": {
+   "lat": 47.4736827,
+   "lon": 8.3086822,
+   "display": "Baden, Bezirk Baden, Aargau, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "city"
+  },
+  "Beekse Bergen|Hilvarenbeek|Niederlande": {
+   "lat": 51.5250552,
+   "lon": 5.1197983,
+   "display": "Beekse Bergen, Hilvarenbeek, Noord-Brabant, Nederland, 5081 NV, Nederland",
+   "level": "venue"
+  },
+  "Berggasthaus Rigi-Burggeist|Gersau|Schweiz": {
+   "lat": 47.0252124,
+   "lon": 8.5241396,
+   "display": "Rigi Burggeist, Gersau, Schwyz, 6442, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "venue"
+  },
+  "Bergstation Klewenalp|Beckenried|Schweiz": {
+   "lat": 46.9398953,
+   "lon": 8.473478,
+   "display": "Bergstation Klewenalp, Klewenalp-Stollen, Sunnigrain, Klewenalp, Beckenried, Nidwalden, 6375, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "venue"
+  },
+  "Bernexpo Halle 6.1 Cube (Festhalle)|Bern|Schweiz": {
+   "lat": 46.9484742,
+   "lon": 7.4521749,
+   "display": "Bern, Verwaltungskreis Bern-Mittelland, Verwaltungsregion Bern-Mittelland, Bern/Berne, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "city"
+  },
+  "Blievenstorf|Blievenstorf|Deutschland": {
+   "lat": 53.3619078,
+   "lon": 11.6608603,
+   "display": "Blievenstorf, Neustadt-Glewe, Ludwigslust-Parchim, Mecklenburg-Vorpommern, Deutschland",
+   "level": "city"
+  },
+  "Boulderhalle Hebdi|Liestal|Schweiz": {
+   "lat": 47.4839723,
+   "lon": 7.7347783,
+   "display": "Liestal, Bezirk Liestal, Basel-Landschaft, 4410, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "city"
+  },
+  "Brown-Boveri-Platz|Baden|Schweiz": {
+   "lat": 47.4785216,
+   "lon": 8.3063069,
+   "display": "Brown Boveri Platz, Allmend, Baden, Bezirk Baden, Aargau, 5401, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "venue"
+  },
+  "Bushland Hideaway|Texas Yelarbon Road|Australien": {
+   "lat": -28.6621555,
+   "lon": 150.8429743,
+   "display": "Texas - Yelarbon Road, Glenarbon, Queensland, 4385, Australia",
+   "level": "city"
+  },
+  "CAFE BAR MOKKA|Thun|Schweiz": {
+   "lat": 46.7598442,
+   "lon": 7.6238613,
+   "display": "Mokka, 14, Allmendstrasse, Thun, Verwaltungskreis Thun, Verwaltungsregion Oberland, Bern/Berne, 3600, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "venue"
+  },
+  "CLUB04|Zürich|Schweiz": {
+   "lat": 47.3744489,
+   "lon": 8.5410422,
+   "display": "Zürich, Bezirk Zürich, Zürich, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "city"
+  },
+  "Calca|Valle Sagrado|Peru": {
+   "lat": -13.3593912,
+   "lon": -72.0152012,
+   "display": "Valle Sagrado de los Incas, Cusco, Perú",
+   "level": "city"
+  },
+  "Charal|Zernez|Schweiz": {
+   "lat": 46.6979839,
+   "lon": 10.0943311,
+   "display": "Zernez, Engiadina Bassa/Val Müstair, Graubünden/Grischun/Grigioni, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "city"
+  },
+  "Château de Beaumesnil|Château de Beaumesnil|Frankreich": {
+   "lat": 49.0140126,
+   "lon": 0.7115986,
+   "display": "Château de Beaumesnil, Rue des Forges, Beaumesnil, Mesnil-en-Ouche, Bernay, Eure, Normandie, France métropolitaine, 27410, France",
+   "level": "city"
+  },
+  "Club Bellevue|Zürich|Schweiz": {
+   "lat": 47.3674891,
+   "lon": 8.5460956,
+   "display": "Club Bellevue, 6, Rämistrasse, Hochschulen, Altstadt, Zürich, Bezirk Zürich, Zürich, 8001, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "venue"
+  },
+  "Club Kino Exil|Düdingen|Schweiz": {
+   "lat": 46.849747,
+   "lon": 7.1904436,
+   "display": "Düdingen, Sensebezirk, Fribourg/Freiburg, 3186, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "city"
+  },
+  "Club Parterre One Music|Basel|Schweiz": {
+   "lat": 47.5581077,
+   "lon": 7.5878261,
+   "display": "Basel, Basel-Stadt, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "city"
+  },
+  "Club Schlaflos|Aarau|Schweiz": {
+   "lat": 47.3927146,
+   "lon": 8.0444448,
+   "display": "Aarau, Bezirk Aarau, Aargau, 5000, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "city"
+  },
+  "Dadow / Eldena|Dadow / Eldena|Deutschland": {
+   "lat": 53.2211561,
+   "lon": 11.4901031,
+   "display": "Dadow, Gorlosen, Grabow, Ludwigslust-Parchim, Mecklenburg-Vorpommern, 19294, Deutschland",
+   "level": "venue"
+  },
+  "Dancing zur Zinne|Sargans|Schweiz": {
+   "lat": 47.0482641,
+   "lon": 9.4401995,
+   "display": "Sargans, Wahlkreis Sarganserland, St. Gallen, 7320, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "city"
+  },
+  "Deutschland|Deutschland|Deutschland": {
+   "lat": 51.1638175,
+   "lon": 10.4478313,
+   "display": "Deutschland",
+   "level": "country"
+  },
+  "Domats|Domats|Frankreich": {
+   "lat": 48.1148016,
+   "lon": 3.0665531,
+   "display": "Domats, Sens, Yonne, Bourgogne-Franche-Comté, France métropolitaine, 89150, France",
+   "level": "city"
+  },
+  "Dádpuszta|Igar|Ungarn": {
+   "lat": 46.7695424,
+   "lon": 18.4379274,
+   "display": "Dádpuszta, Igar, Sárbogárdi járás, Fejér megye, Dunántúl, 7015, Magyarország",
+   "level": "venue"
+  },
+  "E3 Strand|Eersel|Niederlande": {
+   "lat": 51.3792292,
+   "lon": 5.3308362,
+   "display": "E3 Strand, Eersel, Noord-Brabant, Nederland",
+   "level": "venue"
+  },
+  "Eispaläste Schwarzsee|Schwarzsee|Schweiz": {
+   "lat": 46.6946229,
+   "lon": 7.2994607,
+   "display": "Buvette Eispaläste, 27, Schwarzseestrasse, Lichtena, Zollhaus, Plaffeien, Sensebezirk, Fribourg/Freiburg, 1716, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "venue"
+  },
+  "Eldena|Eldena|Deutschland": {
+   "lat": 53.2310174,
+   "lon": 11.4227812,
+   "display": "Eldena, Grabow, Ludwigslust-Parchim, Mecklenburg-Vorpommern, Deutschland",
+   "level": "city"
+  },
+  "Elysia|Münchenstein|Schweiz": {
+   "lat": 47.5316814,
+   "lon": 7.6074516,
+   "display": "Elysia, 36, Frankfurt-Strasse, Dreispitz, St. Alban, Münchenstein, Bezirk Arlesheim, Basel-Landschaft, 4142, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "venue"
+  },
+  "Euregia Fähre|Romanshorn|Schweiz": {
+   "lat": 47.5654452,
+   "lon": 9.3776036,
+   "display": "Romanshorn, Bezirk Arbon, Thurgau, 8590, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "city"
+  },
+  "Evenemententerrein Biddinghuizen|Evenemententerrein Biddinghuizen|Niederlande": {
+   "lat": 52.4552216,
+   "lon": 5.6921598,
+   "display": "Biddinghuizen, Dronten, Flevoland, Nederland",
+   "level": "city"
+  },
+  "Fabrik Du Plaisir|Zürich|Schweiz": {
+   "lat": 47.3744489,
+   "lon": 8.5410422,
+   "display": "Zürich, Bezirk Zürich, Zürich, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "city"
+  },
+  "Fazenda Meia Lua|São Paulo|Brasilien": {
+   "lat": -23.5506507,
+   "lon": -46.6333824,
+   "display": "São Paulo, Região Sudeste, Brasil",
+   "level": "city"
+  },
+  "Ferienland Crispendorf|Schleiz|Deutschland": {
+   "lat": 50.5796131,
+   "lon": 11.7018848,
+   "display": "Ferienland Crispendorf – Gaststätte, L 1103, Erkmannsdorf, Crispendorf, Schleiz, Saale-Orla-Kreis, Thüringen, 07907, Deutschland",
+   "level": "venue"
+  },
+  "Festivalgelände Praschitsch|Zernez|Schweiz": {
+   "lat": 46.6979839,
+   "lon": 10.0943311,
+   "display": "Zernez, Engiadina Bassa/Val Müstair, Graubünden/Grischun/Grigioni, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "city"
+  },
+  "Floor Club & Lounge|Kloten|Schweiz": {
+   "lat": 47.4493374,
+   "lon": 8.5919957,
+   "display": "Floor Club, Oberfeldstrasse, Kloten, Bezirk Bülach, Zürich, 8302, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "venue"
+  },
+  "Frankreich|Frankreich|Frankreich": {
+   "lat": 46.603354,
+   "lon": 1.8883335,
+   "display": "France",
+   "level": "country"
+  },
+  "Friedas Büxe|Zürich|Schweiz": {
+   "lat": 47.3744489,
+   "lon": 8.5410422,
+   "display": "Zürich, Bezirk Zürich, Zürich, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "city"
+  },
+  "Garage8|Olten|Schweiz": {
+   "lat": 47.3496571,
+   "lon": 7.903787,
+   "display": "Olten, Bezirk Olten, Amtei Olten-Gösgen, Solothurn, 4600, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "city"
+  },
+  "Garliner See|Karstädt OT Garlin|Deutschland": {
+   "lat": 53.1844107,
+   "lon": 11.6794362,
+   "display": "Garlin, Karstädt, Prignitz, Brandenburg, 19357, Deutschland",
+   "level": "city"
+  },
+  "Gaskessel|Bern|Schweiz": {
+   "lat": 46.9383273,
+   "lon": 7.4423798,
+   "display": "Gaskessel, 25, Sandrainstrasse, Marzili, Sandrain, Stadtteil III, Bern, Verwaltungskreis Bern-Mittelland, Verwaltungsregion Bern-Mittelland, Bern/Berne, 3007, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "venue"
+  },
+  "Gemeindesaal Churwalden|Churwalden|Schweiz": {
+   "lat": 46.7784526,
+   "lon": 9.5429675,
+   "display": "Churwalden, Plessur, Graubünden/Grischun/Grigioni, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "city"
+  },
+  "Gianpula Village|Medasia Playa|Futuro Club)": {
+   "lat": 35.8756618,
+   "lon": 14.4179207,
+   "display": "Gianpula, Triq Ta' Gianpula, Ħal Muxi, Ħaż-Żebbuġ, Reġjun Punent, ZBG 3716, Malta",
+   "level": "venue"
+  },
+  "Gießen|Gießen|Deutschland": {
+   "lat": 50.5862066,
+   "lon": 8.6742306,
+   "display": "Gießen, Landkreis Gießen, Hessen, Deutschland",
+   "level": "city"
+  },
+  "Glenaroua|Victoria|Australien": {
+   "lat": -37.1111016,
+   "lon": 144.9594502,
+   "display": "Glenaroua, Victoria, Australia",
+   "level": "venue"
+  },
+  "Global Tribe Eco-Village|Almonte|Spanien": {
+   "lat": 37.2611686,
+   "lon": -6.5175751,
+   "display": "Almonte, El Condado, Huelva, Andalucía, España",
+   "level": "city"
+  },
+  "HEAT Club|Sion|Schweiz": {
+   "lat": 46.2222202,
+   "lon": 7.3513135,
+   "display": "Heat Club, 122, Route des Ronquoz, Sion, Valais central, Valais/Wallis, 1950, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "venue"
+  },
+  "Haaren|Haaren|Niederlande": {
+   "lat": 51.6022563,
+   "lon": 5.227508,
+   "display": "Haaren, Oisterwijk, Noord-Brabant, Nederland",
+   "level": "city"
+  },
+  "Halle 622|Zürich-Oerlikon|Schweiz": {
+   "lat": 47.4137008,
+   "lon": 8.5436327,
+   "display": "Halle 622, 23, Jungholzstrasse, Oerlikon, Kreis 11, Zürich, Bezirk Zürich, Zürich, 8050, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "venue"
+  },
+  "Hamburg|Hamburg|Deutschland": {
+   "lat": 53.5501721,
+   "lon": 10.0013165,
+   "display": "Hamburg, Deutschland",
+   "level": "city"
+  },
+  "Hannover|Hannover|Deutschland": {
+   "lat": 52.3744779,
+   "lon": 9.7385532,
+   "display": "Hannover, Region Hannover, Niedersachsen, Deutschland",
+   "level": "city"
+  },
+  "Hilvarenbeek|Hilvarenbeek|Niederlande": {
+   "lat": 51.486984,
+   "lon": 5.1469728,
+   "display": "Hilvarenbeek, Noord-Brabant, Nederland",
+   "level": "city"
+  },
+  "Hinterhof|Basel|Schweiz": {
+   "lat": 47.5399238,
+   "lon": 7.6067791,
+   "display": "Das Viertel, 81, Münchensteinerstrasse, St. Alban, Grossbasel, Basel, Basel-Stadt, 4052, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "venue"
+  },
+  "Hippie Beach|Hippie Beach|Schweiz": {
+   "lat": 46.7985624,
+   "lon": 8.2319736,
+   "display": "Schweiz / Suisse / Svizzera / Svizra",
+   "level": "country"
+  },
+  "Hubbly Bar & Lounge|Luzern|Schweiz": {
+   "lat": 47.0518303,
+   "lon": 8.2980208,
+   "display": "Hubbly Bubbly Lounge, Baselstrasse, Gibraltar, Neustadt, Reussbühl, Luzern, 6003, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "venue"
+  },
+  "Idanha-a-Nova|Idanha-a-Nova|Portugal": {
+   "lat": 39.9260883,
+   "lon": -7.2436356,
+   "display": "Idanha-a-Nova, Castelo Branco, Portugal",
+   "level": "city"
+  },
+  "Jatzhütte Davos|Davos Platz|Schweiz": {
+   "lat": 46.7663828,
+   "lon": 9.8516751,
+   "display": "Jatzhütte, 5, Jakobshorn, Davos, Prättigau/Davos, Graubünden/Grischun/Grigioni, 7270, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "venue"
+  },
+  "JungfrauPark|Interlaken|Schweiz": {
+   "lat": 46.6855231,
+   "lon": 7.8585139,
+   "display": "Interlaken, Verwaltungskreis Interlaken-Oberhasli, Verwaltungsregion Oberland, Bern/Berne, 3800, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "city"
+  },
+  "KUGL - Kultur am Gleis|St. Gallen|Schweiz": {
+   "lat": 47.4189909,
+   "lon": 9.3650248,
+   "display": "KUGL - Kultur am Gleis, 2, Güterbahnhofstrasse, Riethüsli, St. Gallen, Wahlkreis St. Gallen, St. Gallen, 9000, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "venue"
+  },
+  "Kiel|Kiel|Deutschland": {
+   "lat": 54.3227085,
+   "lon": 10.135555,
+   "display": "Kiel, Altenholz, Schleswig-Holstein, Deutschland",
+   "level": "city"
+  },
+  "Ko Pha Ngan|Ko Pha Ngan|Thailand": {
+   "lat": 9.7349503,
+   "lon": 100.0305711,
+   "display": "เกาะพะงัน, จังหวัดสุราษฎร์ธานี, ประเทศไทย",
+   "level": "city"
+  },
+  "Koh Ta Kiev|Koh Ta Kiev|Kambodscha": {
+   "lat": 10.4919796,
+   "lon": 103.5965827,
+   "display": "កោះ​តាគៀវ, ភូមិអុង, សង្កាត់រាម, កំពង់សោម, ខេត្តព្រះសីហនុ, ព្រះរាជាណាចក្រ​កម្ពុជា",
+   "level": "city"
+  },
+  "Kugl - Kultur am Gleis|St. Gallen|Schweiz": {
+   "lat": 47.4189909,
+   "lon": 9.3650248,
+   "display": "KUGL - Kultur am Gleis, 2, Güterbahnhofstrasse, Riethüsli, St. Gallen, Wahlkreis St. Gallen, St. Gallen, 9000, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "venue"
+  },
+  "Kugl – Kultur am Gleis|St. Gallen|Schweiz": {
+   "lat": 47.4189909,
+   "lon": 9.3650248,
+   "display": "KUGL - Kultur am Gleis, 2, Güterbahnhofstrasse, Riethüsli, St. Gallen, Wahlkreis St. Gallen, St. Gallen, 9000, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "venue"
+  },
+  "Kulti Wetzikon|Wetzikon|Schweiz": {
+   "lat": 47.3237367,
+   "lon": 8.7868446,
+   "display": "Medikon/Kulti, Zürcherstrasse, Unterwetzikon, Wetzikon (ZH), Bezirk Hinwil, Zürich, 8621, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "venue"
+  },
+  "Kulturclub Tösstal|Turbenthal|Schweiz": {
+   "lat": 47.4410759,
+   "lon": 8.8322686,
+   "display": "Tösstalstrasse, Fridtal, Turbenthal, Bezirk Winterthur, Zürich, 8487, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "venue"
+  },
+  "Kulturfabrik Wetzikon|Wetzikon|Schweiz": {
+   "lat": 47.3248119,
+   "lon": 8.7869095,
+   "display": "Kulturfabrik, 40, Zürcherstrasse, Unterwetzikon, Wetzikon (ZH), Bezirk Hinwil, Zürich, 8620, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "venue"
+  },
+  "Kulturfabrik Wetzikon (Kulti)|Wetzikon|Schweiz": {
+   "lat": 47.3186649,
+   "lon": 8.7918823,
+   "display": "Wetzikon, Poststrasse, Unterwetzikon, Kempten, Wetzikon (ZH), Bezirk Hinwil, Zürich, 8620, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "venue"
+  },
+  "Kulturfabrik Wetzikon (Kulti)|Wetzikon (ZH)|Schweiz": {
+   "lat": 47.3186649,
+   "lon": 8.7918823,
+   "display": "Wetzikon, Poststrasse, Unterwetzikon, Kempten, Wetzikon (ZH), Bezirk Hinwil, Zürich, 8620, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "venue"
+  },
+  "Kulturzentrum Galvanik|Zug|Schweiz": {
+   "lat": 47.18136,
+   "lon": 8.4839454,
+   "display": "Galvanik, 173, Chamerstrasse, Choller, Zug, 6300, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "venue"
+  },
+  "Kursaal Arosa & Berglocations|Arosa|Schweiz": {
+   "lat": 46.7785932,
+   "lon": 9.6777662,
+   "display": "Kursaal Arosa, Poststrasse, Prätschli, Innerarosa, Arosa, Plessur, Graubünden/Grischun/Grigioni, 7050, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "venue"
+  },
+  "Leipzig|Leipzig|Deutschland": {
+   "lat": 51.3406321,
+   "lon": 12.3747329,
+   "display": "Leipzig, Sachsen, Deutschland",
+   "level": "city"
+  },
+  "Loft Club|Thun|Schweiz": {
+   "lat": 46.7582827,
+   "lon": 7.628086,
+   "display": "Thun, Verwaltungskreis Thun, Verwaltungsregion Oberland, Bern/Berne, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "city"
+  },
+  "Loxstedt|Loxstedt|Deutschland": {
+   "lat": 53.4550192,
+   "lon": 8.5993826,
+   "display": "Loxstedt, Landkreis Cuxhaven, Niedersachsen, 27612, Deutschland",
+   "level": "city"
+  },
+  "Luzern|Luzern|Schweiz": {
+   "lat": 47.052144,
+   "lon": 8.3058123,
+   "display": "Luzern, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "city"
+  },
+  "MUSIGBURG AARBURG|Aarburg|Schweiz": {
+   "lat": 47.3202631,
+   "lon": 7.907189,
+   "display": "Musigburg, 50, Bahnhofstrasse, Aarburg, Bezirk Zofingen, Aargau, 4663, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "venue"
+  },
+  "Maimarkthalle|Mannheim|Deutschland": {
+   "lat": 49.4683637,
+   "lon": 8.5239462,
+   "display": "Maimarkthalle, 113, Xaver-Fuhr-Straße, Neuostheim, Neuostheim/Neuhermsheim, Mannheim, Baden-Württemberg, 68163, Deutschland",
+   "level": "venue"
+  },
+  "Malta|Malta|Malta": {
+   "lat": 35.9311442,
+   "lon": 14.3951627,
+   "display": "Malta",
+   "level": "country"
+  },
+  "Markthalle Toggenburg|Wattwil|Schweiz": {
+   "lat": 47.293486,
+   "lon": 9.0907166,
+   "display": "Markthalle Toggenburg, 21, Austrasse, Tüetlisberg, Wattwil, Ulisbach, Wattwil, Wahlkreis Toggenburg, St. Gallen, 9630, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "venue"
+  },
+  "Micas Garten|Zürich|Schweiz": {
+   "lat": 47.3934798,
+   "lon": 8.4758382,
+   "display": "Micas Garten, Hermetschloostrasse, Altstetten, Kreis 9, Zürich, Bezirk Zürich, Zürich, 8048, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "venue"
+  },
+  "Micas Garten & Alte Kaserne|Zürich|Schweiz": {
+   "lat": 47.3934798,
+   "lon": 8.4758382,
+   "display": "Micas Garten, Hermetschloostrasse, Altstetten, Kreis 9, Zürich, Bezirk Zürich, Zürich, 8048, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "venue"
+  },
+  "Mora|Mora|Schweden": {
+   "lat": 61.0086787,
+   "lon": 14.5442519,
+   "display": "Mora, Mora kommun, Dalarnas län, 792 80, Sverige",
+   "level": "city"
+  },
+  "Move Club|Winterthur|Schweiz": {
+   "lat": 47.4985656,
+   "lon": 8.725165,
+   "display": "Move Club, 90, Technikumstrasse, Heiligberg, Neuwiesen, Stadt, Winterthur, Bezirk Winterthur, Zürich, 8400, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "venue"
+  },
+  "Musikzentrum Sedel|Luzern|Schweiz": {
+   "lat": 47.0651757,
+   "lon": 8.2990322,
+   "display": "Musikzentrum Sedel, 2, Sedel, Ebikon, Luzern, 6020, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "venue"
+  },
+  "Muğla|Muğla|Türkei": {
+   "lat": 37.1642053,
+   "lon": 28.2624288,
+   "display": "Muğla, Ege Bölgesi, Türkiye",
+   "level": "city"
+  },
+  "MySwissFarm|Berikon|Schweiz": {
+   "lat": 47.3528355,
+   "lon": 8.3701013,
+   "display": "Berikon, Bezirk Bremgarten, Aargau, 8965, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "city"
+  },
+  "Myāgdī|Myāgdī|Nepal": {
+   "lat": 28.5439443,
+   "lon": 83.4632633,
+   "display": "म्याग्दी, गण्डकी प्रदेश, 33208, नेपाल",
+   "level": "city"
+  },
+  "MÄX|Zürich|Schweiz": {
+   "lat": 47.3867082,
+   "lon": 8.5171685,
+   "display": "Mäx Club, 24, Zahnradstrasse, Maag Areal / Swiss Prime Site, Escher Wyss, Industriequartier, Zürich, Bezirk Zürich, Zürich, 8005, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "venue"
+  },
+  "München|München|Deutschland": {
+   "lat": 48.1371079,
+   "lon": 11.5753822,
+   "display": "München, Bayern, Deutschland",
+   "level": "city"
+  },
+  "Müritz|Müritz|Deutschland": {
+   "lat": 53.4188545,
+   "lon": 12.7020046,
+   "display": "Müritz, Mecklenburgische Seenplatte, Mecklenburg-Vorpommern, Deutschland",
+   "level": "city"
+  },
+  "NOX Club|Chur|Schweiz": {
+   "lat": 46.854747,
+   "lon": 9.5264904,
+   "display": "Chur, Plessur, Graubünden/Grischun/Grigioni, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "city"
+  },
+  "NPZ Bern|Bern|Schweiz": {
+   "lat": 46.9566963,
+   "lon": 7.4636763,
+   "display": "NPZ, Mingerstrasse, Unders Galgefeld, Beundenfeld, Stadtteil IV, Bern, Verwaltungskreis Bern-Mittelland, Verwaltungsregion Bern-Mittelland, Bern/Berne, 3014, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "venue"
+  },
+  "Nakhon Si Thammarat|Nakhon Si Thammarat|Thailand": {
+   "lat": 8.6772337,
+   "lon": 99.7309635,
+   "display": "จังหวัดนครศรีธรรมราช, ประเทศไทย",
+   "level": "city"
+  },
+  "NewGraffiti|Bern|Schweiz": {
+   "lat": 46.9649695,
+   "lon": 7.4527242,
+   "display": "Jugendzentrum newgraffiti, Scheibenstrasse, Breitfeld, Stadtteil V, Bern, Verwaltungskreis Bern-Mittelland, Verwaltungsregion Bern-Mittelland, Bern/Berne, 3014, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "venue"
+  },
+  "Niederlande|Niederlande|Niederlande": {
+   "lat": 52.2498783,
+   "lon": 5.5416179,
+   "display": "Nederland",
+   "level": "country"
+  },
+  "Niederried bei Kallnach|Niederried bei Kallnach|Schweiz": {
+   "lat": 47.0056578,
+   "lon": 7.2256316,
+   "display": "Niederried bei Kallnach, Golaten, Kallnach, Verwaltungskreis Seeland, Verwaltungsregion Seeland, Bern/Berne, 3207, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "city"
+  },
+  "Nordportal|Baden|Schweiz": {
+   "lat": 47.4736827,
+   "lon": 8.3086822,
+   "display": "Baden, Bezirk Baden, Aargau, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "city"
+  },
+  "Nordstern|Basel|Schweiz": {
+   "lat": 47.5838026,
+   "lon": 7.5868148,
+   "display": "Nordstern, 19, Westquaistrasse, Kleinhüningen, Kleinbasel, Basel, Basel-Stadt, 4057, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "venue"
+  },
+  "Northland|Northland|Neuseeland": {
+   "lat": -35.3755091,
+   "lon": 173.9470106,
+   "display": "Northland, New Zealand / Aotearoa",
+   "level": "city"
+  },
+  "Oberfeldstrasse 12A|Kloten|Schweiz": {
+   "lat": 47.4493848,
+   "lon": 8.5919725,
+   "display": "12a, Oberfeldstrasse, Kloten, Bezirk Bülach, Zürich, 8302, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "venue"
+  },
+  "Ohmstal|Willisau|Schweiz": {
+   "lat": 47.1215184,
+   "lon": 7.99659,
+   "display": "Willisau, Luzern, 6130, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "city"
+  },
+  "Oxwick Farm|Bristol BS37 6PA|Vereinigtes Königreich": {
+   "lat": 51.4430141,
+   "lon": -2.5816622,
+   "display": "City of Bristol, West of England, England, United Kingdom",
+   "level": "city"
+  },
+  "Parco Dora|Turin|Italien": {
+   "lat": 45.0896293,
+   "lon": 7.6667417,
+   "display": "Parco Dora (area Michelin), San Donato, Torino, Piemonte, Italia",
+   "level": "venue"
+  },
+  "Pferderennbahn Schachen|Aarau|Schweiz": {
+   "lat": 47.3916383,
+   "lon": 8.0280257,
+   "display": "Pferderennbahn Aarau, Schwimmbadstrasse, Schachen, Aarau, Bezirk Aarau, Aargau, 5000, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "venue"
+  },
+  "Plaffeien|Plaffeien|Schweiz": {
+   "lat": 46.741454,
+   "lon": 7.2865098,
+   "display": "Plaffeien, Sensebezirk, Fribourg/Freiburg, 1716, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "city"
+  },
+  "Plagnes|Les Monts-verts|Frankreich": {
+   "lat": 44.8506917,
+   "lon": 3.2178425,
+   "display": "Plagnes, Le Bacon, Les Monts-Verts, Mende, Lozère, Occitanie, France métropolitaine, 48200, France",
+   "level": "venue"
+  },
+  "Plan d'eau d'Apt|Apt|Frankreich": {
+   "lat": 43.8883055,
+   "lon": 5.3763398,
+   "display": "Plan d'Eau, Chemin de la Boucheyronne, Parc d'activités des Argiles, Apt, Vaucluse, Provence-Alpes-Côte d'Azur, France métropolitaine, 84400, France",
+   "level": "venue"
+  },
+  "Playa Punta Yaya – Las Salinas|Lima|Peru": {
+   "lat": -12.0459808,
+   "lon": -77.0305912,
+   "display": "Lima, Lima Metropolitana, Lima, 15001, Perú",
+   "level": "city"
+  },
+  "Primišlje|Primišlje|Kroatien": {
+   "lat": 45.1822083,
+   "lon": 15.4730791,
+   "display": "Mjesto Primišlje, Grad Slunj, Karlovačka županija, Hrvatska",
+   "level": "city"
+  },
+  "Provitreff|Zürich|Schweiz": {
+   "lat": 47.3874601,
+   "lon": 8.5302574,
+   "display": "provitreff, 240, Sihlquai, Gewerbeschule, Industriequartier, Zürich, Bezirk Zürich, Zürich, 8005, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "venue"
+  },
+  "Putlitz|Putlitz|Deutschland": {
+   "lat": 53.2505941,
+   "lon": 12.0409827,
+   "display": "Putlitz, Putlitz-Berge, Prignitz, Brandenburg, 16949, Deutschland",
+   "level": "city"
+  },
+  "Pyramid Eco Village|Rtanj|Serbien": {
+   "lat": 43.7760071,
+   "lon": 21.8937805,
+   "display": "Ртањ, Општина Бољевац, Зајечарски управни округ, Централна Србија, Србија",
+   "level": "city"
+  },
+  "Rigi Staffel|Arth|Schweiz": {
+   "lat": 47.0534437,
+   "lon": 8.4741672,
+   "display": "Rigi Staffel, Staffelhöheweg, Arth, Schwyz, 6356, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "venue"
+  },
+  "Rote Fabrik|Zürich|Schweiz": {
+   "lat": 47.3432817,
+   "lon": 8.5364749,
+   "display": "Rote Fabrik, Mythenquai, Wollishofen, Kreis 2, Zürich, Bezirk Zürich, Zürich, 8038, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "venue"
+  },
+  "Rotterdam|Rotterdam|Niederlande": {
+   "lat": 51.9244424,
+   "lon": 4.47775,
+   "display": "Rotterdam, Zuid-Holland, Nederland",
+   "level": "city"
+  },
+  "Santa Ana Reservoir|Huesca|Spanien": {
+   "lat": 42.1360615,
+   "lon": -0.0298027,
+   "display": "Huesca, Aragón, España",
+   "level": "city"
+  },
+  "Scheltenpass|Schelten|Schweiz": {
+   "lat": 47.3357046,
+   "lon": 7.5818278,
+   "display": "Scheltenpass, Scheltenstrasse, Mümliswil-Ramiswil, Bezirk Thal, Amtei Thal-Gäu, Solothurn, 4719, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "venue"
+  },
+  "Schlaflos Club|Aarau|Schweiz": {
+   "lat": 47.3927146,
+   "lon": 8.0444448,
+   "display": "Aarau, Bezirk Aarau, Aargau, 5000, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "city"
+  },
+  "Schlosshof|Münchwilen|Schweiz": {
+   "lat": 47.4951032,
+   "lon": 9.0293475,
+   "display": "Schlosshof, Bettwiesen, Bezirk Münchwilen, Thurgau, 9553, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "venue"
+  },
+  "Schneebar Hörhausen|Homburg|Schweiz": {
+   "lat": 47.6344325,
+   "lon": 9.0062342,
+   "display": "Homburg, Bezirk Frauenfeld, Thurgau, 8508, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "city"
+  },
+  "Schweiz|Schweiz|Schweiz": {
+   "lat": 46.7985624,
+   "lon": 8.2319736,
+   "display": "Schweiz / Suisse / Svizzera / Svizra",
+   "level": "country"
+  },
+  "Schweiz (Location TBA)|Schweiz (Location TBA)|Schweiz": {
+   "level": "none"
+  },
+  "Schweizer Alpen|Schweizer Alpen|Schweiz": {
+   "lat": 46.6610296,
+   "lon": 8.7441722,
+   "display": "Swiss Alps, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "city"
+  },
+  "Schwyz|Schwyz|Schweiz": {
+   "lat": 47.0571976,
+   "lon": 8.7222073,
+   "display": "Schwyz, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "city"
+  },
+  "Secret Forest|Niedergörsdorf|Deutschland": {
+   "lat": 51.9508295,
+   "lon": 12.9874288,
+   "display": "Niedergörsdorf, Teltow-Fläming, Brandenburg, 14913, Deutschland",
+   "level": "city"
+  },
+  "Secret Location|Olten (wird noch angekündigt)|Schweiz": {
+   "lat": 47.3496571,
+   "lon": 7.903787,
+   "display": "Olten, Bezirk Olten, Amtei Olten-Gösgen, Solothurn, 4600, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "city"
+  },
+  "SiFA Festzelt Etziwiese|Sirnach|Schweiz": {
+   "lat": 47.461402,
+   "lon": 8.9934296,
+   "display": "Sirnach, Bezirk Münchwilen, Thurgau, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "city"
+  },
+  "Sion|Sion|Schweiz": {
+   "lat": 46.2311749,
+   "lon": 7.3588795,
+   "display": "Sion, Valais central, Valais/Wallis, 1950, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "city"
+  },
+  "Sommer Zauber|Münchwilen|Schweiz": {
+   "lat": 47.4580911,
+   "lon": 8.9626972,
+   "display": "Bezirk Münchwilen, Thurgau, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "city"
+  },
+  "Sous Soul|Bern|Schweiz": {
+   "lat": 46.9484898,
+   "lon": 7.4430463,
+   "display": "Sous Soul, 4, Spitalgasse, Rotes Quartier, Stadtteil I, Bern, Verwaltungskreis Bern-Mittelland, Verwaltungsregion Bern-Mittelland, Bern/Berne, 3011, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "venue"
+  },
+  "Sportpark d'n Donk|Oisterwijk|Niederlande": {
+   "lat": 51.570384,
+   "lon": 5.1782768,
+   "display": "Den Donk, 12, Sportlaan, Westend, Hondsberg, Oisterwijk, Noord-Brabant, Nederland, 5062 JK, Nederland",
+   "level": "venue"
+  },
+  "Stadtchäller Winterthur|Winterthur|Schweiz": {
+   "lat": 47.4974218,
+   "lon": 8.7583972,
+   "display": "Stadtchäller Winterthur, 184, St. Gallerstrasse, Talwiesen, Grüze, Oberwinterthur, Winterthur, Bezirk Winterthur, Zürich, 8404, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "venue"
+  },
+  "Sursee|Sursee|Schweiz": {
+   "lat": 47.1725301,
+   "lon": 8.1067781,
+   "display": "Sursee, Luzern, 6210, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "city"
+  },
+  "Säntis Schwebebahn|Hundwil|Schweiz": {
+   "lat": 47.2562926,
+   "lon": 9.3185236,
+   "display": "Säntis-Schwebebahn, Schwägalp, Hundwil, Hinterland, Appenzell Ausserrhoden, 9107, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "venue"
+  },
+  "TSCHARNI BERN|Bern|Schweiz": {
+   "lat": 46.9476586,
+   "lon": 7.3877338,
+   "display": "Tiergarten Tscharni, Fellerstrasse, Ackerli, Bethlehem, Stadtteil VI, Bern, Verwaltungskreis Bern-Mittelland, Verwaltungsregion Bern-Mittelland, Bern/Berne, 3027, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "venue"
+  },
+  "Ta' Qali National Park|Attard|Malta": {
+   "lat": 35.8925032,
+   "lon": 14.4214409,
+   "display": "Il-Park Nazzjonali ta' Ta' Qali, Ħ'Attard, Reġjun Tramuntana, Malta",
+   "level": "venue"
+  },
+  "UnvermeidBar|Baden|Schweiz": {
+   "lat": 47.4731528,
+   "lon": 8.3082251,
+   "display": "UnvermeidBAR, 22, Rathausgasse, Baden, Bezirk Baden, Aargau, 5400, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "venue"
+  },
+  "Uslar|Uslar|Deutschland": {
+   "lat": 51.6514619,
+   "lon": 9.6783084,
+   "display": "Uslar, Landkreis Northeim, Niedersachsen, 37170, Deutschland",
+   "level": "city"
+  },
+  "Val's Place|Paphos|Zypern": {
+   "lat": 35.1009672,
+   "lon": 32.5091678,
+   "display": "Val's Place, Gialias Bridge, Γιαλιά, Δήμος Πόλις Χρυσοχούς, Επαρχία Πάφου, Κύπρος, Κύπρος - Kıbrıs",
+   "level": "venue"
+  },
+  "Valeč|Valeč|Tschechien": {
+   "lat": 49.1443034,
+   "lon": 16.035687,
+   "display": "Valeč, okres Třebíč, Kraj Vysočina, 675 53, Česko",
+   "level": "city"
+  },
+  "Valeč v Čechách|364 53 Valeč|Tschechien": {
+   "lat": 50.1748206,
+   "lon": 13.2539524,
+   "display": "Valeč v Čechách, Náměstí, Jeřeň, Valeč, okres Karlovy Vary, Karlovarský kraj, 364 55, Česko",
+   "level": "venue"
+  },
+  "Vieure|Vieure|Frankreich": {
+   "lat": 46.5014402,
+   "lon": 2.8755012,
+   "display": "Vieure, Moulins, Allier, Auvergne-Rhône-Alpes, France métropolitaine, 03430, France",
+   "level": "city"
+  },
+  "Waimatenui East Road|Northland|Neuseeland": {
+   "lat": -35.6203141,
+   "lon": 173.7293418,
+   "display": "Waimatenui East Road, Kaipara District, Northland, New Zealand / Aotearoa",
+   "level": "venue"
+  },
+  "Waldhütte|Stein|Schweiz": {
+   "lat": 47.3780478,
+   "lon": 9.3417144,
+   "display": "Stein (AR), Hinterland, Appenzell Ausserrhoden, 9063, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "city"
+  },
+  "Werk21|Zürich|Schweiz": {
+   "lat": 47.3744489,
+   "lon": 8.5410422,
+   "display": "Zürich, Bezirk Zürich, Zürich, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "city"
+  },
+  "Willy-Brandt-Zeltlagerplatz Reinwarzhofen 17|Thalmässing|Deutschland": {
+   "lat": 49.1013772,
+   "lon": 11.2244449,
+   "display": "Thalmässing, Landkreis Roth, Bayern, 91177, Deutschland",
+   "level": "city"
+  },
+  "X-TRA|Zürich|Schweiz": {
+   "lat": 47.3840807,
+   "lon": 8.5329345,
+   "display": "X-TRA, 118, Limmatstrasse, Gewerbeschule, Industriequartier, Zürich, Bezirk Zürich, Zürich, 8031, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "venue"
+  },
+  "X-TRA Haus der Musik|Zürich|Schweiz": {
+   "lat": 47.3744489,
+   "lon": 8.5410422,
+   "display": "Zürich, Bezirk Zürich, Zürich, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "city"
+  },
+  "Xtase workshop|Zürich|Schweiz": {
+   "lat": 47.3744489,
+   "lon": 8.5410422,
+   "display": "Zürich, Bezirk Zürich, Zürich, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "city"
+  },
+  "Zaścianek Babie Lato|99-417 Bolimów|Polen": {
+   "lat": 52.0880543,
+   "lon": 20.1756437,
+   "display": "99-417, gmina Bolimów, powiat skierniewicki, województwo łódzkie, Polska",
+   "level": "city"
+  },
+  "Zinkbad|Zürich|Schweiz": {
+   "lat": 47.3934892,
+   "lon": 8.4900742,
+   "display": "Zinkbad Club, 2, Geerenweg, Fogo, Altstetten, Kreis 9, Zürich, Bezirk Zürich, Zürich, 8048, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "venue"
+  },
+  "Zinkbad Eventhalle|Zürich|Schweiz": {
+   "lat": 47.3744489,
+   "lon": 8.5410422,
+   "display": "Zürich, Bezirk Zürich, Zürich, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "city"
+  },
+  "Zug|Zug|Schweiz": {
+   "lat": 47.1486137,
+   "lon": 8.5539378,
+   "display": "Zug, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "city"
+  },
+  "Zürich|Zürich|Schweiz": {
+   "lat": 47.3744489,
+   "lon": 8.5410422,
+   "display": "Zürich, Bezirk Zürich, Zürich, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "city"
+  },
+  "Zürichsee-Becken|Zürich|Schweiz": {
+   "lat": 47.3744489,
+   "lon": 8.5410422,
+   "display": "Zürich, Bezirk Zürich, Zürich, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "city"
+  },
+  "hidden|Solothurn|Schweiz": {
+   "lat": 47.31874,
+   "lon": 7.6698284,
+   "display": "Solothurn, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "city"
+  },
+  "lacour.club|Biel/Bienne|Schweiz": {
+   "lat": 47.1402077,
+   "lon": 7.2439029,
+   "display": "Biel/Bienne, Verwaltungskreis Biel/Bienne, Verwaltungsregion Seeland, Bern/Berne, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "city"
+  },
+  "z'KUNZ Food & Drinks|Hünibach (Hilterfingen)|Schweiz": {
+   "lat": 46.747135,
+   "lon": 7.6484293,
+   "display": "Hünibach, Hilterfingen, Verwaltungskreis Thun, Verwaltungsregion Oberland, Bern/Berne, 3626, Schweiz / Suisse / Svizzera / Svizra",
+   "level": "city"
+  },
+  "İstanbul|İstanbul|Türkei": {
+   "lat": 41.006381,
+   "lon": 28.9758715,
+   "display": "İstanbul, Fatih, İstanbul, Marmara Bölgesi, 34122, Türkiye",
+   "level": "city"
+  }
+ }
+}

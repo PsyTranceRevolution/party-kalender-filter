@@ -4,6 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Party Kalender – Genre-Filter | PsyTranceRevolution</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <style>
   * { box-sizing: border-box; }
   html, body { margin: 0; padding: 0; }
@@ -129,10 +131,44 @@
   .signup-btn:hover { background: #ff5da2; }
   .signup small { display: block; margin-top: 10px; font-size: 12px; color: #8a8a8a; }
   .foot { margin-top: 24px; font-size: 12px; color: #8a8a8a; text-align: center; }
+  .map-link {
+    display: inline-block;
+    background: #2a2a2a; color: #f2f2f2;
+    border: 1px solid #555; border-radius: 8px;
+    padding: 8px 12px; font-size: 13px; text-decoration: none;
+  }
+  .map-link:hover { border-color: #ff2e88; color: #fff; }
+  .map-panel h2 { font-size: 18px; margin: 0 0 4px; color: #fff; }
+  .map-panel .map-sub { color: #bdbdbd; font-size: 13px; margin: 0 0 10px; }
+  #map { height: 480px; border-radius: 8px; background: #1a1a1a; z-index: 1; }
+  .map-info { font-size: 13px; color: #bdbdbd; margin-top: 8px; }
+  .map-info b { color: #fff; }
+  .map-pin-wrap { position: relative; width: 18px; height: 18px; }
+  .map-pin {
+    width: 14px; height: 14px; border-radius: 50%;
+    border: 2px solid #fff; box-shadow: 0 1px 5px rgba(0,0,0,.6); margin: 2px;
+  }
+  .map-pin-n {
+    position: absolute; top: -7px; right: -7px;
+    background: #ff2e88; color: #fff; border-radius: 999px;
+    font-size: 10px; font-weight: 700; line-height: 1; padding: 2px 5px;
+    border: 1px solid #fff;
+  }
+  .leaflet-container { font-family: inherit; }
+  .leaflet-popup-content-wrapper { background: #1f1f1f; color: #f2f2f2; border: 1px solid #555; }
+  .leaflet-popup-content { font-size: 13px; line-height: 1.45; margin: 10px 12px; }
+  .leaflet-popup-tip { background: #1f1f1f; border: 1px solid #555; }
+  .leaflet-popup-content a { color: #ff5da2; }
+  .leaflet-popup-content .p-date { color: #ff8fbf; font-weight: 600; }
+  .leaflet-popup-content .p-title { font-weight: 700; font-size: 14px; margin: 1px 0; }
+  .leaflet-popup-content .p-place { color: #bdbdbd; }
+  .leaflet-popup-content .p-multi { border-top: 1px solid #333; padding-top: 6px; margin-top: 6px; }
+  .leaflet-popup-content .p-multi:first-child { border-top: none; padding-top: 0; margin-top: 0; }
   @media (max-width: 560px) {
     .thumb { flex-basis: 72px; width: 72px; height: 72px; }
     .thumb .ph { font-size: 32px; }
     h1 { font-size: 19px; }
+    #map { height: 380px; }
   }
 </style>
 </head>
@@ -146,6 +182,7 @@
     <div class="row">
       <button class="btn" id="btnShowAll" type="button">Alle anzeigen</button>
       <button class="btn" id="btnHideAll" type="button">Alle ausblenden</button>
+      <a class="map-link" href="#karte">🗺 Zur Karte</a>
       <input type="search" id="search" placeholder="Suchen: Titel, Ort, Stadt, Stil …" autocomplete="off">
       <select id="region" aria-label="Region">
         <option value="all">Alle Orte</option>
@@ -164,6 +201,13 @@
 
   <div class="counter" id="counter"></div>
   <div id="list"><div class="loading">Events werden geladen …</div></div>
+
+  <div class="panel map-panel" id="karte">
+    <h2>Karte</h2>
+    <p class="map-sub">Wo die gefilterten Partys stattfinden – tippe auf einen Pin für Datum, Ort und Link.</p>
+    <div id="map"></div>
+    <div class="map-info" id="mapInfo">Karte wird geladen …</div>
+  </div>
   <div class="signup" id="signup">
     <h2>Keine Party mehr verpassen</h2>
     <p>Melde dich an und erfahre per E-Mail, wenn neue Partys und Festivals dazukommen – ein Update pro Woche, nur für die Genres, die du wählst.</p>
@@ -210,6 +254,12 @@
   var btnClearLoc = document.getElementById('btnClearLoc');
   var locFilter = null; // { kind: 'venue'|'city', value: string }
   var locIndex = { venues: [], cities: [] };
+  var venues = {};       // venue|city|country -> {lat, lon, display, level} (aus venues.json)
+  var geoCache = {};     // clientseitig nachgeschlagene Venues (zusätzlich in localStorage)
+  var map = null, markerLayer = null, mapFitted = false;
+  var lastFiltered = [];
+  var geoQueue = [], geoQueuedKeys = {}, geoRunning = false;
+  var GEO_LS_KEY = 'ptm-venues-v1';
   var suggestItems = [];
   var suggestActive = -1;
 
@@ -345,6 +395,181 @@
     });
   }
 
+  // ---- Karte (Leaflet + OpenStreetMap) ----
+  function venueKey(ev) {
+    return [ev.venue || '', ev.city || '', ev.country || ''].join('|');
+  }
+
+  // Koordinaten für einen Event: zuerst venues.json, dann clientseitiger Cache.
+  // Liefert null, wenn der Ort noch nie nachgeschlagen wurde.
+  function resolveVenue(ev) {
+    var key = venueKey(ev);
+    if (venues.hasOwnProperty(key)) return venues[key];
+    if (geoCache.hasOwnProperty(key)) return geoCache[key];
+    return null;
+  }
+
+  function loadGeoCache() {
+    try {
+      var raw = window.localStorage && localStorage.getItem(GEO_LS_KEY);
+      if (raw) {
+        var parsed = JSON.parse(raw);
+        if (parsed && typeof parsed === 'object') geoCache = parsed;
+      }
+    } catch (e) { /* localStorage nicht verfügbar – egal */ }
+  }
+
+  function saveGeoCache() {
+    try {
+      if (window.localStorage) localStorage.setItem(GEO_LS_KEY, JSON.stringify(geoCache));
+    } catch (e) { /* ignorieren */ }
+  }
+
+  // Ein Nominatim-Lookup (Browser darf keinen eigenen User-Agent setzen).
+  function nominatimFetch(q) {
+    if (typeof fetch !== 'function') return Promise.resolve(null);
+    var url = 'https://nominatim.openstreetmap.org/search?format=jsonv2&limit=1&q='
+      + encodeURIComponent(q);
+    return fetch(url, { headers: { 'Accept': 'application/json' } })
+      .then(function (r) {
+        if (!r.ok) throw new Error('HTTP ' + r.status);
+        return r.json();
+      })
+      .then(function (d) {
+        if (d && d.length) {
+          return { lat: parseFloat(d[0].lat), lon: parseFloat(d[0].lon),
+                   display: d[0].display_name || '' };
+        }
+        return null;
+      })
+      .catch(function () { return null; });
+  }
+
+  // Venue für den clientseitigen Lookup vormerken (einmal pro Key).
+  function queueGeo(ev) {
+    var key = venueKey(ev);
+    if (geoQueuedKeys[key] || geoCache.hasOwnProperty(key) || venues.hasOwnProperty(key)) return false;
+    geoQueuedKeys[key] = true;
+    geoQueue.push({ key: key, venue: ev.venue || '', city: ev.city || '', country: ev.country || '' });
+    return true;
+  }
+
+  // Warteschlange abarbeiten: max. 1 Anfrage/Sekunde (Nominatim-Regel),
+  // zuerst "Venue, Stadt, Land", dann "Stadt, Land" als Fallback.
+  function processGeoQueue() {
+    if (geoRunning || geoQueue.length === 0) return;
+    geoRunning = true;
+    var item = geoQueue.shift();
+    delete geoQueuedKeys[item.key];
+    var q1 = [item.venue, item.city, item.country].filter(Boolean).join(', ');
+    var q2 = [item.city, item.country].filter(Boolean).join(', ');
+    nominatimFetch(q1).then(function (res) {
+      if (res) { res.level = 'venue'; return res; }
+      return nominatimFetch(q2).then(function (res2) {
+        if (res2) res2.level = 'city';
+        return res2;
+      });
+    }).then(function (res) {
+      geoCache[item.key] = res || { level: 'none' };
+      saveGeoCache();
+      renderMap(lastFiltered);
+    }).catch(function () {
+      geoCache[item.key] = { level: 'none' };
+      saveGeoCache();
+    }).then(function () {
+      geoRunning = false;
+      if (geoQueue.length > 0) setTimeout(processGeoQueue, 1100);
+    });
+  }
+
+  function initMap() {
+    if (map || !window.L) return;
+    var el = document.getElementById('map');
+    if (!el) return;
+    map = L.map('map').setView([46.8182, 8.2275], 7);
+    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      maxZoom: 19,
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>-Mitwirkende'
+    }).addTo(map);
+    markerLayer = L.featureGroup().addTo(map);
+    setTimeout(function () { map.invalidateSize(); }, 300);
+  }
+
+  function popupHtml(events) {
+    var html = '';
+    events.forEach(function (ev) {
+      var place = [ev.venue, ev.city].filter(Boolean).join(', ');
+      html += '<div class="p-multi">';
+      html += '<div class="p-date">' + esc(fmtDate(ev.datetime)) + ' · ' + esc(fmtTime(ev)) + '</div>';
+      html += '<div class="p-title">' + esc(ev.title) + '</div>';
+      if (place) html += '<div class="p-place">' + esc(place) + '</div>';
+      html += '<div>' + esc((ev.genres || []).join(' • ')) + '</div>';
+      if (ev.sourceUrl) {
+        html += '<a href="' + esc(ev.sourceUrl) + '" target="_blank" rel="noopener">Zur Event-Seite ↗</a>';
+      }
+      html += '</div>';
+    });
+    return html;
+  }
+
+  function updateMapInfo(filtered, withPin, withoutPin) {
+    var el = document.getElementById('mapInfo');
+    if (!el) return;
+    if (!window.L) {
+      el.textContent = 'Die Karte konnte nicht geladen werden (Karten-Bibliothek nicht erreichbar).';
+      return;
+    }
+    el.innerHTML = '<b>' + withPin + '</b> von ' + filtered.length + ' gefilterten Events auf der Karte'
+      + (withoutPin ? ' · ' + withoutPin + ' ohne genauen Ort (kein Pin)' : '')
+      + (geoQueue.length ? ' · Ortssuche läuft …' : '');
+  }
+
+  // Marker neu rendern – synchron mit den Filtern. Events mit identischen
+  // Koordinaten teilen sich einen Pin; das Popup listet dann alle Events
+  // an diesem Ort. Beim ersten Rendern zoomt die Karte auf alle Pins.
+  function renderMap(filtered) {
+    lastFiltered = filtered;
+    if (!map || !markerLayer) { updateMapInfo(filtered, 0, filtered.length); return; }
+    markerLayer.clearLayers();
+    var groups = {};
+    var withPin = 0, withoutPin = 0, pending = 0;
+    filtered.forEach(function (ev) {
+      var entry = resolveVenue(ev);
+      if (entry && entry.lat != null) {
+        var gk = entry.lat.toFixed(5) + ',' + entry.lon.toFixed(5);
+        if (!groups[gk]) groups[gk] = { lat: entry.lat, lon: entry.lon, events: [] };
+        groups[gk].events.push(ev);
+        withPin++;
+      } else if (entry && entry.level === 'none') {
+        withoutPin++;
+      } else {
+        withoutPin++;
+        if (queueGeo(ev)) pending++;
+      }
+    });
+    Object.keys(groups).forEach(function (gk) {
+      var g = groups[gk];
+      var firstGenre = (g.events[0].genres && g.events[0].genres[0]) || 'Psytrance';
+      var color = GENRE_COLORS[firstGenre] || '#555555';
+      var n = g.events.length;
+      var icon = L.divIcon({
+        className: '',
+        html: '<div class="map-pin-wrap"><div class="map-pin" style="background:' + color + '"></div>'
+          + (n > 1 ? '<span class="map-pin-n">' + n + '</span>' : '') + '</div>',
+        iconSize: [18, 18], iconAnchor: [9, 9]
+      });
+      var m = L.marker([g.lat, g.lon], { icon: icon });
+      m.bindPopup(popupHtml(g.events), { maxWidth: 280 });
+      markerLayer.addLayer(m);
+    });
+    if (!mapFitted && markerLayer.getLayers().length) {
+      map.fitBounds(markerLayer.getBounds().pad(0.15));
+      mapFitted = true;
+    }
+    updateMapInfo(filtered, withPin, withoutPin);
+    if (pending > 0) processGeoQueue();
+  }
+
   function applyFilters() {
     var sel = getSelected();
     var q = (searchEl.value || '').trim().toLowerCase();
@@ -385,6 +610,7 @@
           ? 'Wähle mindestens ein Genre aus, um Events zu sehen.'
           : 'Keine Events für diese Filter.') +
         '</div>';
+      renderMap([]);
       return;
     }
 
@@ -434,6 +660,7 @@
         this.textContent = open ? 'Details ▴' : 'Details ▾';
       });
     }
+    renderMap(filtered);
   }
 
   document.getElementById('btnShowAll').addEventListener('click', function () {
@@ -513,6 +740,16 @@
       buildLocIndex();
       renderGenreButtons(counts);
       footEl.textContent = 'Stand: ' + (data.generated || 'unbekannt') + ' · Quelle: Party Kalender Schweiz (Google Calendar)';
+      // venues.json ist optional (alte Deployments): ohne sie läuft die
+      // Karte nur mit dem clientseitigen Lookup.
+      return fetch('venues.json')
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .catch(function () { return null; });
+    })
+    .then(function (vdata) {
+      if (vdata && vdata.venues) venues = vdata.venues;
+      loadGeoCache();
+      initMap();
       applyFilters();
     })
     .catch(function (err) {

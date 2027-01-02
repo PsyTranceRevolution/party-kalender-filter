@@ -21,14 +21,38 @@ blockierten Velo-Nachbau (Wix Harmony kann keinen Code).
   Regionsfilter und Textsuche. Aktiver Filter steht im Zähler
   („X von 220 Events · in/an [Location]") und lässt sich per
   „✕ Location-Filter löschen" (oder Text leeren) zurücksetzen.
+  **Karte (seit 02.01.2027):** Unter der Eventliste eine Karten-Sektion
+  („Karte", Leaflet + OpenStreetMap) mit einem Pin pro Event-Ort
+  (Popup: Datum, Uhrzeit, Titel, Venue, Stadt, Genre, Link zur
+  Event-Seite). Die Marker folgen den Filtern (Genre, Region, Suche,
+  Location) und rendern bei jeder Filteränderung neu. Anker-Link
+  „🗺 Zur Karte" oben bei den Filtern. Orte aus `venues.json`; fehlt
+  ein Ort, schlägt die Seite ihn clientseitig per Nominatim nach
+  (gedrosselt, max. 1 Anfrage/Sekunde, Ergebnis im localStorage
+  zwischengespeichert). Events mit identischen Koordinaten teilen sich
+  einen Pin (mit Anzahl-Badge); das Popup listet dann alle Events
+  an diesem Ort.
 - `events.json` – 220 Events (30.12.2026–25.09.2027, Stand 29.12.2026,
   187 mit Bild). Wird täglich vom Workflow neu erzeugt.
+- `venues.json` – Geocodierte Orte zu den Events (Stand 02.01.2027):
+  167 eindeutige Venues (Schlüssel `Venue|Stadt|Land`), je mit lat/lon,
+  Anzeigename und Level (`venue`/`city`/`country`/`none`). Wird von
+  `geocode-venues.py` erzeugt; der tägliche Workflow rührt sie NICHT an.
+- `geocode-venues.py` – liest die eindeutigen Venues aus events.json und
+  geocodiert sie über Nominatim (max. 1 Anfrage/Sekunde, User-Agent
+  `PsyTranceRevolution-PartyMap/1.0`): erst „Venue, Stadt, Land", dann
+  markantes Venue-Stichwort + Stadt, dann „Stadt, Land". Bereits
+  geocodierte Keys werden übernommen. Manuell laufen lassen, wenn neue
+  Venues dazukommen.
 - `update-events.py` – holt den öffentlichen ICS-Feed serverseitig,
   parst ihn (gleiche Logik wie `../parse-ics.py`), erhält bekannte
   Titelbilder und holt og:image für neue/bildlose Events nach
   (max. 30 pro Lauf).
 - `.github/workflows/update-events.yml` – läuft täglich 06:00 UTC
-  (07:00 MEZ im Winter), committet nur bei Änderung.
+  (07:00 MEZ im Winter), committet nur bei Änderung. **Wichtig:** Der
+  Workflow committet nur `events.json` (`git add events.json`) –
+  `venues.json`, `index.html` und `geocode-venues.py` bleiben davon
+  unberührt.
 
 ## Deployment (Browser-Schritte)
 
@@ -67,3 +91,8 @@ blockierten Velo-Nachbau (Wix Harmony kann keinen Code).
 - Lokale Tests (29.12.2026): JS-Syntax ok, Python ok, Update-Skript
   im Testlauf ok (220 Events, 187 mit Bild), Seitentest mit jsdom
   ok (220 Events gerendert, Genre-Schalter, Suche, Region, Details).
+- Lokale Tests Karte (02.01.2027): JS-Syntax ok, Geocoding ok
+  (167 Venues: 68 Venue-, 92 Stadt-, 6 Land-Level, 1 ohne Treffer),
+  Seitentest mit jsdom ok (220 Events, 147 Pins gruppiert, 219 mit Pin,
+  1 ohne Pin; Genre-Filter und Suche synchronisieren die Marker;
+  Popup mit Datum, Ort, Genre und Link geprüft).
