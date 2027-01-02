@@ -1,70 +1,9 @@
 {
- "generated": "2027-01-01",
+ "generated": "2027-01-02",
  "source": "Party Kalender Schweiz (Google Calendar ICS)",
- "cutoff": "2027-01-01",
- "count": 187,
+ "cutoff": "2027-01-02",
+ "count": 184,
  "events": [
-  {
-   "key": "20270101-hinterhof-neujahr-basel",
-   "uid": "d5b5hu55lk5hkjmhfmskunaoig@google.com",
-   "title": "HINTERHOF Neujahr (Basel)",
-   "datetime": "2027-01-01T22:00:00+01:00",
-   "date": "2027-01-01",
-   "time": "22:00",
-   "allDay": false,
-   "venue": "Hinterhof",
-   "city": "Basel",
-   "country": "Schweiz",
-   "region": "Schweiz",
-   "genres": [
-    "Psytrance",
-    "Progressive"
-   ],
-   "style": "Psytrance / Progressive / Goa",
-   "sourceUrl": "https://www.goabase.net/de/party/?country=Switzerland",
-   "locationRaw": "Hinterhof, Basel, Schweiz",
-   "imageUrl": "https://img.goabase.net/images/page/goabase-party--103-800x420.jpg"
-  },
-  {
-   "key": "20270101-the-psytherapie-vol-6-deutschland",
-   "uid": "fe93l5sm39qhbkpfqdfuchkmf4@google.com",
-   "title": "THE PSYTHERAPIE VOL.6 (Deutschland)",
-   "datetime": "2027-01-01T22:00:00+01:00",
-   "date": "2027-01-01",
-   "time": "22:00",
-   "allDay": false,
-   "venue": "Kiel",
-   "city": "Kiel",
-   "country": "Deutschland",
-   "region": "International",
-   "genres": [
-    "Hi-Tech"
-   ],
-   "style": "Hi-Tech (Goabase)",
-   "sourceUrl": null,
-   "locationRaw": "Kiel, Deutschland",
-   "imageUrl": null
-  },
-  {
-   "key": "20270101-kobosil-basel",
-   "uid": "mqj5pft42p12ds75n80r9jg884@google.com",
-   "title": "Kobosil (Basel)",
-   "datetime": "2027-01-01T23:00:00+01:00",
-   "date": "2027-01-01",
-   "time": "23:00",
-   "allDay": false,
-   "venue": "Nordstern",
-   "city": "Basel",
-   "country": "Schweiz",
-   "region": "Schweiz",
-   "genres": [
-    "Techno"
-   ],
-   "style": "Techno (Eventfrog Schweiz, NEU)",
-   "sourceUrl": "https://eventfrog.ch/de/events/ch/house-techno-partys.html",
-   "locationRaw": "Nordstern, Basel, Schweiz",
-   "imageUrl": "https://eventfrog.ch/img/ogimage-fallback.png"
-  },
   {
    "key": "20270102-neujahrstanz-8-luzern",
    "uid": "1ajos9j7p45q49p08kdvv5tunc@google.com",
